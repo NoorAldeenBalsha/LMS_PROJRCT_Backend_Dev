@@ -14,8 +14,8 @@ export class MailService {
   port: 465,
   secure: true, // true لأنك تستخدم بورت 465
   auth: {
-    user: 'mhabnoor75@gmail.com',
-    pass: 'grylxexibuiscxwa',
+    user: '',
+    pass: '',
   },
 });
   }
