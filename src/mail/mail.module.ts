@@ -16,8 +16,8 @@ import { EjsAdapter } from '@nestjs-modules/mailer/dist/adapters/ejs.adapter';
       port: 465,
       secure: true, // true if using 465
       auth: {
-        user: 'mhabnoor75@gmail.com',
-    pass: 'grylxexibuiscxwa',
+        user: '',
+    pass: '',
       },
     },
     defaults: {
